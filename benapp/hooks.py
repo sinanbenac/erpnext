@@ -1,8 +1,8 @@
 app_name = "benapp"
-app_title = "benapp"
-app_publisher = "benjali"
-app_description = "nil"
-app_email = "benacbsolution@gmail.com"
+app_title = "Benapp"
+app_publisher = "Benjali"
+app_description = "Nil"
+app_email = "benacbsolution@gmal.com"
 app_license = "mit"
 
 # Apps
@@ -15,7 +15,7 @@ app_license = "mit"
 # 	{
 # 		"name": "benapp",
 # 		"logo": "/assets/benapp/logo.png",
-# 		"title": "benapp",
+# 		"title": "Benapp",
 # 		"route": "/benapp",
 # 		"has_permission": "benapp.api.permission.has_app_permission"
 # 	}

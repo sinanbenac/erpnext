@@ -1,9 +1,9 @@
 [project]
 name = "benapp"
 authors = [
-    { name = "benjali", email = "benacbsolution@gmail.com"}
+    { name = "Benjali", email = "benacbsolution@gmal.com"}
 ]
-description = "nil"
+description = "Nil"
 requires-python = ">=3.10"
 readme = "README.md"
 dynamic = ["version"]

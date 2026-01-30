@@ -1,6 +1,6 @@
-### benapp
+### Benapp
 
-nil
+Nil
 
 ### Installation
 
